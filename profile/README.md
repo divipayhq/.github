@@ -23,3 +23,5 @@ We also do all of our development right here on GitHub so you can be sure the de
 If you're looking for your next role, we'd love to work with you, here are our [open roles](https://jobs.lever.co/weel).
 
 Additionally if you're looking to learn a bit more about us please visit [our website](https://letsweel.com/) and [the Weelhouse blog](https://letsweel.com/resources/the-weelhouse).
+
+We also build free tools for the finance community. Check out [Who charged me?](https://merchants.letsweel.com)
